@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables (NEVER push secrets)
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# OS / Editor files
+.DS_Store
+.vscode/

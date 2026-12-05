@@ -1,0 +1,1 @@
+# This project is analysing the feedback using the Gemini api key and classifying it as Positive and negative. Streamlit is being used for the classification.
